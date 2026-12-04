@@ -1,0 +1,541 @@
+﻿	public static void ResetAll() { }
+
+	// RVA: 0xA990B0 Offset: 0xA976B0 VA: 0x180A990B0
+	private static void Set(GameSettingsData d, KeyBindings.Info info, string keyName) { }
+
+	// RVA: 0xA98A60 Offset: 0xA97060 VA: 0x180A98A60
+	public static void Sanitize(GameSettingsData d) { }
+
+	// RVA: 0xA978F0 Offset: 0xA95EF0 VA: 0x180A978F0
+	public static Key KeyOf(GameKey k) { }
+
+	// RVA: 0xA98020 Offset: 0xA96620 VA: 0x180A98020
+	public static Key Parse(string keyName) { }
+
+	// RVA: 0xA964F0 Offset: 0xA94AF0 VA: 0x180A964F0
+	public static string ControlPath(GameKey k) { }
+
+	// RVA: 0xA96FE0 Offset: 0xA955E0 VA: 0x180A96FE0
+	public static string KeyLabel(string keyName) { }
+
+	// RVA: 0xA980A0 Offset: 0xA966A0 VA: 0x180A980A0
+	private static string PrintableLabel(string keyName) { }
+
+	// RVA: 0xA992D0 Offset: 0xA978D0 VA: 0x180A992D0
+	private static void .cctor() { }
+}
+
+// Namespace: RosyutsuH
+[Serializable]
+public class KeyBindData // TypeDefIndex: 264
+{
+	// Fields
+	public string id; // 0x10
+	public string key; // 0x18
+
+	// Methods
+
+	// RVA: 0x499790 Offset: 0x497D90 VA: 0x180499790
+	public void .ctor() { }
+}
+
+// Namespace: RosyutsuH
+public enum GameLanguage // TypeDefIndex: 265
+{
+	// Fields
+	public int value__; // 0x0
+	public const GameLanguage Japanese = 0;
+	public const GameLanguage English = 1;
+	public const GameLanguage ChineseSimplified = 2;
+	public const GameLanguage ChineseTraditional = 3;
+	public const GameLanguage Korean = 4;
+}
+
+// Namespace: 
+private sealed class Loc.TcKey // TypeDefIndex: 266
+{
+	// Fields
+	public string context; // 0x10
+	public string ja; // 0x18
+
+	// Methods
+
+	// RVA: 0x499790 Offset: 0x497D90 VA: 0x180499790
+	public void .ctor() { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+[Serializable]
+private sealed class Loc.<>c // TypeDefIndex: 267
+{
+	// Fields
+	public static readonly Loc.<>c <>9; // 0x0
+	public static Comparison<TextAsset> <>9__30_0; // 0x8
+	public static Action<string> <>9__30_1; // 0x10
+
+	// Methods
+
+	// RVA: 0xAB0CD0 Offset: 0xAAF2D0 VA: 0x180AB0CD0
+	private static void .cctor() { }
+
+	// RVA: 0x499790 Offset: 0x497D90 VA: 0x180499790
+	public void .ctor() { }
+
+	// RVA: 0xAB02A0 Offset: 0xAAE8A0 VA: 0x180AB02A0
+	internal int <LoadTables>b__30_0(TextAsset a, TextAsset b) { }
+
+	// RVA: 0xAB02F0 Offset: 0xAAE8F0 VA: 0x180AB02F0
+	internal void <LoadTables>b__30_1(string m) { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class Loc.<>c__DisplayClass27_0 // TypeDefIndex: 268
+{
+	// Fields
+	public string code; // 0x10
+
+	// Methods
+
+	// RVA: 0x499790 Offset: 0x497D90 VA: 0x180499790
+	public void .ctor() { }
+
+	// RVA: 0xAB0510 Offset: 0xAAEB10 VA: 0x180AB0510
+	internal void <SetLanguage>b__0(GameSettingsData x) { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class Loc.<>c__DisplayClass50_0 // TypeDefIndex: 269
+{
+	// Fields
+	public object[] args; // 0x10
+	public object a0; // 0x18
+	public object a1; // 0x20
+	public object a2; // 0x28
+
+	// Methods
+
+	// RVA: 0x499790 Offset: 0x497D90 VA: 0x180499790
+	public void .ctor() { }
+
+	// RVA: 0xAB0830 Offset: 0xAAEE30 VA: 0x180AB0830
+	internal string <Plural>b__0(Match m) { }
+}
+
+// Namespace: RosyutsuH
+public static class Loc // TypeDefIndex: 270
+{
+	// Fields
+	public const int LanguageCount = 5;
+	public static readonly string[] Codes; // 0x0
+	public static readonly string[] NativeNames; // 0x8
+	public const string TableFolder = "Loc";
+	[CompilerGenerated]
+	private static int <Revision>k__BackingField; // 0x10
+	[CompilerGenerated]
+	private static Action Changed; // 0x18
+	private static int _lang; // 0x20
+	private static int _preview; // 0x24
+	private static LocEngine _engine; // 0x28
+	private static bool _sceneHooked; // 0x30
+	private static readonly ConditionalWeakTable<string, Loc.TcKey> _tcKeys; // 0x38
+	private static readonly Dictionary<string, Dictionary<string, string>> _tcCache; // 0x40
+	private static readonly Regex PluralToken; // 0x48
+	private static readonly ConditionalWeakTable<string, object> _kept; // 0x50
+	private static readonly object KeptMark; // 0x58
+	private static Font _builtin; // 0x60
+	private static readonly Font[] _fonts; // 0x68
+	private static bool _quitHooked; // 0x70
+	private static readonly string[][] FontNames; // 0x78
+	private static readonly ConditionalWeakTable<Text, object> _fixedFont; // 0x80
+
+	// Properties
+	public static int Revision { get; set; }
+	public static GameLanguage Language { get; }
+	public static bool IsJapanese { get; }
+	public static string SentenceGap { get; }
+	public static string Code { get; }
+	public static Font BuiltinFont { get; }
+	public static Font Font { get; }
+
+	// Methods
+
+	[CompilerGenerated]
+	// RVA: 0xAAB350 Offset: 0xAA9950 VA: 0x180AAB350
+	public static int get_Revision() { }
+
+	[CompilerGenerated]
+	// RVA: 0xAAB530 Offset: 0xAA9B30 VA: 0x180AAB530
+	private static void set_Revision(int value) { }
+
+	[CompilerGenerated]
+	// RVA: 0xAAAF00 Offset: 0xAA9500 VA: 0x180AAAF00
+	public static void add_Changed(Action value) { }
+
+	[CompilerGenerated]
+	// RVA: 0xAAB430 Offset: 0xAA9A30 VA: 0x180AAB430
+	public static void remove_Changed(Action value) { }
+
+	[RuntimeInitializeOnLoadMethod(4)]
+	// RVA: 0xAA9560 Offset: 0xAA7B60 VA: 0x180AA9560
+	private static void ResetStatics() { }
+
+	// RVA: 0xAAB2B0 Offset: 0xAA98B0 VA: 0x180AAB2B0
+	public static GameLanguage get_Language() { }
+
+	// RVA: 0xAAB260 Offset: 0xAA9860 VA: 0x180AAB260
+	public static bool get_IsJapanese() { }
+
+	// RVA: 0xAAB3A0 Offset: 0xAA99A0 VA: 0x180AAB3A0
+	public static string get_SentenceGap() { }
+
+	// RVA: 0xAAB120 Offset: 0xAA9720 VA: 0x180AAB120
+	public static string get_Code() { }
+
+	// RVA: 0xAA7EA0 Offset: 0xAA64A0 VA: 0x180AA7EA0
+	public static int IndexOfCode(string code) { }
+
+	// RVA: 0xAA7F90 Offset: 0xAA6590 VA: 0x180AA7F90
+	private static void Init() { }
+
+	// RVA: 0xAA9EB0 Offset: 0xAA84B0 VA: 0x180AA9EB0
+	public static void Sync(string code) { }
+
+	// RVA: 0xAA9690 Offset: 0xAA7C90 VA: 0x180AA9690
+	public static void SetLanguage(GameLanguage language) { }
+
+	// RVA: 0xAA9170 Offset: 0xAA7770 VA: 0x180AA9170
+	public static void Preview(Nullable<GameLanguage> language) { }
+
+	// RVA: 0xAA6050 Offset: 0xAA4650 VA: 0x180AA6050
+	private static void Apply(int lang, bool notify) { }
+
+	// RVA: 0xAA89A0 Offset: 0xAA6FA0 VA: 0x180AA89A0
+	private static void LoadTables(int lang) { }
+
+	// RVA: 0xAA9FA0 Offset: 0xAA85A0 VA: 0x180AA9FA0
+	public static string T(string ja) { }
+
+	// RVA: 0xAAA0E0 Offset: 0xAA86E0 VA: 0x180AAA0E0
+	public static string Tc(string context, string ja) { }
+
+	// RVA: 0xAA8D90 Offset: 0xAA7390 VA: 0x180AA8D90
+	public static string N(string ja) { }
+
+	// RVA: 0xAA68E0 Offset: 0xAA4EE0 VA: 0x180AA68E0
+	public static string F(string ja, object a0) { }
+
+	// RVA: 0xAA7080 Offset: 0xAA5680 VA: 0x180AA7080
+	public static string F(string ja, object a0, object a1) { }
+
+	// RVA: 0xAA6BB0 Offset: 0xAA51B0 VA: 0x180AA6BB0
+	public static string F(string ja, object a0, object a1, object a2) { }
+
+	// RVA: 0xAA7450 Offset: 0xAA5A50 VA: 0x180AA7450
+	public static string F(string ja, object[] args) { }
+
+	// RVA: 0xAA9670 Offset: 0xAA7C70 VA: 0x180AA9670
+	private static string SafeFormat(string ja, object[] args) { }
+
+	// RVA: 0xAA64B0 Offset: 0xAA4AB0 VA: 0x180AA64B0
+	private static object Arg(object a) { }
+
+	// RVA: 0xAA83B0 Offset: 0xAA69B0 VA: 0x180AA83B0
+	private static bool JoinOnly(string ja) { }
+
+	// RVA: 0xAA8470 Offset: 0xAA6A70 VA: 0x180AA8470
+	private static string Join(string ja, object[] args) { }
+
+	// RVA: 0xAA8D20 Offset: 0xAA7320 VA: 0x180AA8D20
+	private static string Made(string s) { }
+
+	// RVA: 0xAA67F0 Offset: 0xAA4DF0 VA: 0x180AA67F0
+	public static string Done(string s) { }
+
+	// RVA: 0xAA8E10 Offset: 0xAA7410 VA: 0x180AA8E10
+	private static string Particles(string s) { }
+
+	// RVA: 0xAA8EA0 Offset: 0xAA74A0 VA: 0x180AA8EA0
+	private static string Pattern(string ja) { }
+
+	// RVA: 0xAA8FD0 Offset: 0xAA75D0 VA: 0x180AA8FD0
+	private static string Plural(string p, object a0, object a1, object a2, object[] args) { }
+
+	// RVA: 0xAA9380 Offset: 0xAA7980 VA: 0x180AA9380
+	public static string Render(string text) { }
+
+	// RVA: 0xAA88E0 Offset: 0xAA6EE0 VA: 0x180AA88E0
+	public static string Keep(string s) { }
+
+	// RVA: 0xAA8110 Offset: 0xAA6710 VA: 0x180AA8110
+	public static bool IsKept(string s) { }
+
+	// RVA: 0xAA7B20 Offset: 0xAA6120 VA: 0x180AA7B20
+	public static string For(Text target, string text) { }
+
+	// RVA: 0xAA6560 Offset: 0xAA4B60 VA: 0x180AA6560
+	public static string D(string ja) { }
+
+	// RVA: 0xAA7C80 Offset: 0xAA6280 VA: 0x180AA7C80
+	public static bool Has(string ja) { }
+
+	// RVA: 0xAAB000 Offset: 0xAA9600 VA: 0x180AAB000
+	public static Font get_BuiltinFont() { }
+
+	// RVA: 0xAAB210 Offset: 0xAA9810 VA: 0x180AAB210
+	public static Font get_Font() { }
+
+	// RVA: 0xAA77C0 Offset: 0xAA5DC0 VA: 0x180AA77C0
+	public static Font FontFor(GameLanguage language) { }
+
+	// RVA: 0xAA8720 Offset: 0xAA6D20 VA: 0x180AA8720
+	public static void KeepJapaneseFont(Text text) { }
+
+	// RVA: 0xAA81B0 Offset: 0xAA67B0 VA: 0x180AA81B0
+	public static bool IsManagedFont(Font font) { }
+
+	// RVA: 0xAA65B0 Offset: 0xAA4BB0 VA: 0x180AA65B0
+	private static void DestroyFonts() { }
+
+	// RVA: 0xAA7D80 Offset: 0xAA6380 VA: 0x180AA7D80
+	private static void HookScenes() { }
+
+	// RVA: 0xAA8DA0 Offset: 0xAA73A0 VA: 0x180AA8DA0
+	private static void OnSceneLoaded(Scene scene, LoadSceneMode mode) { }
+
+	// RVA: 0xAA97C0 Offset: 0xAA7DC0 VA: 0x180AA97C0
+	private static void SweepTexts(int prevLang, LocEngine prevEngine) { }
+
+	// RVA: 0xAAA4E0 Offset: 0xAA8AE0 VA: 0x180AAA4E0
+	private static void .cctor() { }
+}
+
+// Namespace: 
+private sealed class LocEngine.Template // TypeDefIndex: 271
+{
+	// Fields
+	public string key; // 0x10
+	public string source; // 0x18
+	public Regex regex; // 0x20
+	public bool broken; // 0x28
+	public Regex piece; // 0x30
+	public bool pieceBroken; // 0x38
+	public LocEngine.Part[] parts; // 0x40
+	public int staticLen; // 0x48
+	public int holes; // 0x4C
+	public bool[] numeric; // 0x50
+
+	// Methods
+
+	// RVA: 0x499790 Offset: 0x497D90 VA: 0x180499790
+	public void .ctor() { }
+}
+
+// Namespace: 
+private struct LocEngine.Part // TypeDefIndex: 272
+{
+	// Fields
+	public string text; // 0x0
+	public int hole; // 0x8
+	public string one; // 0x10
+	public string many; // 0x18
+}
+
+// Namespace: 
+private struct LocEngine.Rule // TypeDefIndex: 273
+{
+	// Fields
+	public Regex regex; // 0x0
+	public string pattern; // 0x8
+}
+
+// Namespace: 
+private struct LocEngine.Piece // TypeDefIndex: 274
+{
+	// Fields
+	public string text; // 0x0
+	public int hole; // 0x8
+	public bool numeric; // 0xC
+	public string one; // 0x10
+	public string many; // 0x18
+}
+
+// Namespace: 
+[CompilerGenerated]
+[Serializable]
+private sealed class LocEngine.<>c // TypeDefIndex: 275
+{
+	// Fields
+	public static readonly LocEngine.<>c <>9; // 0x0
+	public static ConditionalWeakTable.CreateValueCallback<string, object> <>9__48_0; // 0x8
+
+	// Methods
+
+	// RVA: 0xAB0C60 Offset: 0xAAF260 VA: 0x180AB0C60
+	private static void .cctor() { }
+
+	// RVA: 0x499790 Offset: 0x497D90 VA: 0x180499790
+	public void .ctor() { }
+
+	// RVA: 0xAB0360 Offset: 0xAAE960 VA: 0x180AB0360
+	internal object <MarkMade>b__48_0(string _) { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class LocEngine.<>c__DisplayClass62_0 // TypeDefIndex: 276
+{
+	// Fields
+	public int[] at; // 0x10
+
+	// Methods
+
+	// RVA: 0x499790 Offset: 0x497D90 VA: 0x180499790
+	public void .ctor() { }
+
+	// RVA: 0xAB0A60 Offset: 0xAAF060 VA: 0x180AB0A60
+	internal int <TryLifted>b__0(int a, int b) { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class LocEngine.<>c__DisplayClass74_0 // TypeDefIndex: 277
+{
+	// Fields
+	public LocEngine <>4__this; // 0x10
+	public int depth; // 0x18
+
+	// Methods
+
+	// RVA: 0x499790 Offset: 0x497D90 VA: 0x180499790
+	public void .ctor() { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class LocEngine.<>c__DisplayClass74_1 // TypeDefIndex: 278
+{
+	// Fields
+	public Match m; // 0x10
+	public LocEngine.<>c__DisplayClass74_0 CS$<>8__locals1; // 0x18
+
+	// Methods
+
+	// RVA: 0x499790 Offset: 0x497D90 VA: 0x180499790
+	public void .ctor() { }
+
+	// RVA: 0xAB0AB0 Offset: 0xAAF0B0 VA: 0x180AB0AB0
+	internal string <TryRules>b__0(Match h) { }
+}
+
+// Namespace: RosyutsuH
+public sealed class LocEngine // TypeDefIndex: 279
+{
+	// Fields
+	public readonly Dictionary<string, string> Table; // 0x10
+	private readonly Dictionary<string, string> _nodes; // 0x18
+	private readonly List<LocEngine.Template> _templates; // 0x20
+	private readonly Dictionary<int, List<LocEngine.Template>> _byPrefix; // 0x28
+	private readonly Dictionary<int, List<LocEngine.Template>> _bySuffix; // 0x30
+	private readonly List<LocEngine.Template> _generic; // 0x38
+	private readonly HashSet<string> _templateKeys; // 0x40
+	private readonly List<LocEngine.Rule> _rules; // 0x48
+	private readonly Dictionary<string, string> _cache; // 0x50
+	private readonly Dictionary<int, List<string>> _wordsByHead; // 0x58
+	private bool _indexed; // 0x60
+	private readonly ConditionalWeakTable<string, object> _made; // 0x68
+	private static readonly object MadeMark; // 0x0
+	private readonly HashSet<char> _targetOnly; // 0x70
+	private readonly HashSet<char> _sourceOnly; // 0x78
+	public bool Western; // 0x80
+	public bool Chinese; // 0x81
+	public bool Korean; // 0x82
+	public Action<string> OnMiss; // 0x88
+	public const char PluralMark = '\xe000';
+	private static readonly Regex PluralToken; // 0x8
+	private const string EdgeTail = "пјљгѓ»пјЏгЂЃгЂ‚пј€гЂЊгЂЋпјќв†’";
+	private const string EdgeHead = "пјљгѓ»пјЏгЂЃгЂ‚пј‰гЂЌгЂЏ";
+	private const string UnitChars = "з§’е€†ж™‚ж—Ґй™ђдєєд»¶е›ћжњ¬еЏ°йљЋеЂ‹жћљгЃ¤ж­іе††еЂЌзµ„е№ґз•ЄеЏ·mпЅЌ%пј…";
+	private readonly Dictionary<string, string> _partCache; // 0x90
+	private static readonly string[] ParticleMarks; // 0x10
+	private static readonly string[] ParticleClosed; // 0x18
+	private static readonly string[] ParticleOpen; // 0x20
+	private readonly List<LocEngine.Template> _candidates; // 0x98
+	private static readonly Regex RuleHole; // 0x28
+
+	// Methods
+
+	// RVA: 0xA9F1E0 Offset: 0xA9D7E0 VA: 0x180A9F1E0
+	public void Load(string text, string code, string fileName, Action<string> warn) { }
+
+	// RVA: 0xA9C550 Offset: 0xA9AB50 VA: 0x180A9C550
+	public void Add(string ja, string value) { }
+
+	// RVA: 0xA9D090 Offset: 0xA9B690 VA: 0x180A9D090
+	private void DeriveEdges(string ja, string value) { }
+
+	// RVA: 0xAA2480 Offset: 0xAA0A80 VA: 0x180AA2480
+	private static string StripEdge(string v, char separator, bool head) { }
+
+	// RVA: 0xA9D450 Offset: 0xA9BA50 VA: 0x180A9D450
+	private void Derive(string ja, string value, int depth) { }
+
+	// RVA: 0xA9B800 Offset: 0xA99E00 VA: 0x180A9B800
+	private void AddNode(string ja, string value) { }
+
+	// RVA: 0xAA5680 Offset: 0xAA3C80 VA: 0x180AA5680
+	private static string Unescape(string text, int start, int end) { }
+
+	// RVA: 0xA9DFB0 Offset: 0xA9C5B0 VA: 0x180A9DFB0
+	private static bool HasHole(string s) { }
+
+	// RVA: 0xA9FFA0 Offset: 0xA9E5A0 VA: 0x180A9FFA0
+	private static List<LocEngine.Piece> ParseFormat(string s) { }
+
+	// RVA: 0xAA1F90 Offset: 0xAA0590 VA: 0x180AA1F90
+	private static bool SameHoles(string a, string b) { }
+
+	// RVA: 0xA9B930 Offset: 0xA99F30 VA: 0x180A9B930
+	private void AddTemplate(string ja, string value) { }
+
+	// RVA: 0xA9CEE0 Offset: 0xA9B4E0 VA: 0x180A9CEE0
+	private static void Bucket(Dictionary<int, List<LocEngine.Template>> map, int key, LocEngine.Template t) { }
+
+	// RVA: 0xA9E1A0 Offset: 0xA9C7A0 VA: 0x180A9E1A0
+	private void Index() { }
+
+	// RVA: 0xA9B750 Offset: 0xA99D50 VA: 0x180A9B750
+	private static void AddKanji(HashSet<char> set, string s) { }
+
+	// RVA: 0xA9CE00 Offset: 0xA9B400 VA: 0x180A9CE00
+	private static string AsChinese(string line) { }
+
+	// RVA: 0xA9F930 Offset: 0xA9DF30 VA: 0x180A9F930
+	private bool LooksChinese(string line) { }
+
+	// RVA: 0xA9FD90 Offset: 0xA9E390 VA: 0x180A9FD90
+	private void NoteWord(string key) { }
+
+	// RVA: 0xAA1C70 Offset: 0xAA0270 VA: 0x180AA1C70
+	public string Render(string raw) { }
+
+	// RVA: 0xAA1A30 Offset: 0xAA0030 VA: 0x180AA1A30
+	public string RenderPart(string raw) { }
+
+	// RVA: 0xA9FB80 Offset: 0xA9E180 VA: 0x180A9FB80
+	public void MarkMade(string s) { }
+
+	// RVA: 0xA9E960 Offset: 0xA9CF60 VA: 0x180A9E960
+	public bool IsMade(string s) { }
+
+	// RVA: 0xA9EDE0 Offset: 0xA9D3E0 VA: 0x180A9EDE0
+	public static string KoreanParticles(string s) { }
+
+	// RVA: 0xA9DA40 Offset: 0xA9C040 VA: 0x180A9DA40
+	private static int EndsClosed(string s, int at) { }
+
+	// RVA: 0xA9FCC0 Offset: 0xA9E2C0 VA: 0x180A9FCC0
+	private bool NeedsWork(string s) { }
+
